@@ -27,6 +27,27 @@ export const challenges: ChallengeMetadata[] = [
     tags: ["form", "auth"],
     title: "Sign Up",
   },
+  {
+    completedAt: "2026-03-06",
+    description:
+      "Design a credit card checkout form or page. Don't forget the important elements such as the numbers, dates, security numbers, etc.",
+    id: "002",
+    inspiration: [
+      {
+        source: "v0",
+        title: "Credit Card Payment Form",
+        url: "https://v0.dev/community?q=credit+card+checkout",
+      },
+      {
+        source: "v0",
+        title: "Interactive Card Input with Preview",
+        url: "https://v0.dev/community?q=credit+card+preview+form",
+      },
+    ],
+    slug: "credit-card-checkout",
+    tags: ["form", "checkout", "payment"],
+    title: "Credit Card Checkout",
+  },
 ];
 
 export const getChallengeHref = (c: ChallengeMetadata) =>

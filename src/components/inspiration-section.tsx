@@ -3,14 +3,14 @@ import { ArrowUpRight } from "lucide-react";
 import type { InspirationLink } from "@/types/challenge";
 
 const V0Badge = () => (
-    <span
-      className="flex-shrink-0 inline-flex items-center justify-center h-4 w-6
+  <span
+    className="flex-shrink-0 inline-flex items-center justify-center h-4 w-6
                  rounded text-[9px] font-bold tracking-tight
                  bg-zinc-900 text-white dark:bg-white dark:text-zinc-900"
-    >
-      v0
-    </span>
-  );
+  >
+    v0
+  </span>
+);
 
 interface InspirationSectionProps {
   links: InspirationLink[];
